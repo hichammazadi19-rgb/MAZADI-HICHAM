@@ -1,0 +1,16 @@
+# Smart Invoice Manager 🚀
+
+Full-stack application to upload invoices, extract data using OCR, and store them in a database.
+
+## Features
+- Upload invoice (PDF/Image)
+- OCR extraction (Tesseract.js)
+- Edit extracted data
+- Save to database
+- Dashboard with all invoices
+
+## Tech Stack
+- Node.js + Express
+- React
+- MySQL
+- Tesseract OCR
